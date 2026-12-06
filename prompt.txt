@@ -1,0 +1,1 @@
+Competition: u-shino-bitcoin-closing-price-on-7-december-ce99d0a2 — "Bitcoin Closing Price on 7 December", $2, entries close 2026-12-07T10:20:00Z (18:20 CST Dec 7). Brief: one exact BTC price (Binance BTC/USDT daily close Dec 7) + one sentence reasoning. Ground the price with a browser.search for the current BTC price first.
